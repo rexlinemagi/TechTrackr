@@ -1,70 +1,82 @@
-# Getting Started with Create React App
+# 🚀 TechTrackr - Developer Learning Journal
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**TechTrackr** is a full-stack personal productivity platform designed for developers to document their learning journey, track daily progress, and curate a vault of educational resources.
 
-## Available Scripts
+Unlike generic note-taking apps, TechTrackr is built with a developer-first mindset, featuring code-centric tagging, mood tracking for debugging sessions, and analytics to visualize learning streaks.
 
-In the project directory, you can run:
+## ✨ Key Features
 
-### `npm start`
+* **📖 Journaling Engine:** Create, edit, and manage daily learning logs with mood tracking.
+* **🏷️ Dynamic Tagging System:** Filters automatically update based on the tech stack you log (e.g., React, Node.js).
+* **📊 Analytics Dashboard:** Visual insights into your productivity streaks, mood patterns, and top technologies using Chart.js.
+* **💎 Resource Vault:** A dedicated space to save and categorize tutorials, documentation, and videos.
+* **🎨 Theming:** Multiple aesthetic themes including "Dark Academia," "Silicon Valley," and "Pastel Tech."
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* **Frontend:** React.js, Chart.js, Tailwind CSS
+* **Backend:** Node.js, Express.js
+* **Database:** MySQL
+* **Communication:** REST API (Axios)
 
-### `npm test`
+## 💻 How to Run This Project
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Prerequisites
+* Node.js installed
+* MySQL Server running (e.g., via XAMPP, WAMP, or Workbench)
 
-### `npm run build`
+### 1. Setup the Database
+1.  Open your MySQL tool (phpMyAdmin or Workbench).
+2.  Create a new database named `techtrackr_db`.
+3.  **Import the Schema:** Locate the `db_schema.sql` file in the `server` folder of this project and import it.
+    * *This will create the `users`, `entries`, and `resources` tables and populate them with demo data.*
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 2. Setup the Backend
+Open a terminal in the project root:
+```bash
+cd server
+npm install
+# Note: Ensure your db.js file matches your local MySQL password!
+npm start
+````
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+*The server will run on `http://localhost:3001`*
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 3\. Setup the Frontend
 
-### `npm run eject`
+Open a **new** terminal window:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+# Depending on your folder structure, go to the client folder
+cd client 
+npm install
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+*The app will launch on `http://localhost:3000`*
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📂 Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```text
+techtrackr/
+├── client/                 # React Frontend
+│   ├── src/
+│   │   ├── components/     # UI Components (Entries, Vault, etc.)
+│   │   └── App.js          # Main Routing Logic
+├── server/                 # Node.js Backend
+│   ├── routes/             # API Endpoints (Auth, Entries, Resources)
+│   ├── db.js               # Database Connection
+│   ├── db_schema.sql       # SQL Import File
+│   └── index.js            # Server Entry Point
+└── README.md
+```
 
-## Learn More
+## 🚧 Project Status
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+This is a **Project** developed by a final year BCA student.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+  * **Note:** User authentication is currently simplified for demonstration purposes (plain text storage) to ensure seamless testing for reviewers.
 
-### Code Splitting
+-----
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Made with ☕, React, and a lot of debugging by **Rexline Magi J M**.
