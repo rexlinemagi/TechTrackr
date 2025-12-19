@@ -30,6 +30,7 @@ Unlike generic note-taking apps, TechTrackr is built with a developer-first mind
 2.  Create a new database named `techtrackr_db`.
 3.  **Import the Schema:** Locate the `db_schema.sql` file in the `server` folder of this project and import it.
     * *This will create the `users`, `entries`, and `resources` tables and populate them with demo data.*
+4. Replace **YOUR_DB_PASSWORD_HERE** with the password to your database in `db.js` file in the `server` folder of this project.
 
 ### 2. Setup the Backend
 Open a terminal in the project root:
